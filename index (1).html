@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ELPOMAK earn</title>
+<script src="https://telegram.org/js/telegram-web-app.js"></script>
+<style>
+*{box-sizing:border-box}
+body{margin:0;padding:20px;background:#101827;color:white;font-family:Arial}
+header{text-align:center;padding:25px 0}
+h1{color:#35d07f;font-size:30px}
+.balance{background:#1d2b40;padding:25px;border-radius:18px;text-align:center;margin:20px 0}
+.balance h2{color:#35d07f;font-size:32px}
+.menu{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+button{background:#1d2b40;color:white;border:1px solid #30445e;border-radius:14px;padding:25px 10px;font-size:17px}
+button:active{background:#35a86b}
+#message{margin-top:20px;text-align:center;color:#35d07f}
+</style>
+</head>
+<body>
+<header>
+<h1>ELPOMAK earn</h1>
+<p>Play • Earn • Enjoy</p>
+</header>
+<div class="balance">
+<p>Your Balance</p>
+<h2>0 Points</h2>
+</div>
+<div class="menu">
+<button onclick="show('Games')">🎮 Games</button>
+<button onclick="show('Balance')">💰 Balance</button>
+<button onclick="show('Invitation')">👥 Invitation</button>
+<button onclick="show('Withdraw')">💳 Withdraw</button>
+<button onclick="show('Help')">❓ Help</button>
+</div>
+<div id="message">Welcome to ELPOMAK earn!</div>
+<script>
+const tg = window.Telegram.WebApp;
+tg.ready();
+tg.expand();
+function show(name){
+document.getElementById('message').innerText=name+" page coming soon!";
+}
+</script>
+</body>
+</html>
